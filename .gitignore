@@ -1,5 +1,23 @@
+# General
 __pycache__/
-venv/
-.env
+*.py[cod]
+*$py.class
 .DS_Store
+Thumbs.db
+
+# Environment Variables (CRITICAL)
+.env
+.env.local
+
+# Virtual Environment
+venv/
+env/
+.venv/
+
+# IDE Settings
+.vscode/
+.idea/
+
+# Logs
 *.log
+scraper/logs/
